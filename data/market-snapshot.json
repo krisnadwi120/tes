@@ -1,0 +1,135 @@
+{
+  "updatedAt": "2026-04-18T00:00:00.000Z",
+  "quotes": [
+    {
+      "symbol": "AAPL",
+      "shortName": "Apple Inc.",
+      "currency": "USD",
+      "exchange": "NasdaqGS",
+      "regularMarketPrice": 210.15,
+      "regularMarketChange": 1.84,
+      "regularMarketChangePercent": 0.88,
+      "marketState": "CLOSED",
+      "regularMarketTime": 1713398400,
+      "fiftyTwoWeekHigh": 220,
+      "fiftyTwoWeekLow": 165,
+      "marketCap": 3200000000000
+    },
+    {
+      "symbol": "MSFT",
+      "shortName": "Microsoft Corporation",
+      "currency": "USD",
+      "exchange": "NasdaqGS",
+      "regularMarketPrice": 428.45,
+      "regularMarketChange": 3.11,
+      "regularMarketChangePercent": 0.73,
+      "marketState": "CLOSED",
+      "regularMarketTime": 1713398400,
+      "fiftyTwoWeekHigh": 468,
+      "fiftyTwoWeekLow": 367,
+      "marketCap": 3100000000000
+    },
+    {
+      "symbol": "NVDA",
+      "shortName": "NVIDIA Corporation",
+      "currency": "USD",
+      "exchange": "NasdaqGS",
+      "regularMarketPrice": 132.2,
+      "regularMarketChange": 2.4,
+      "regularMarketChangePercent": 1.85,
+      "marketState": "CLOSED",
+      "regularMarketTime": 1713398400,
+      "fiftyTwoWeekHigh": 153,
+      "fiftyTwoWeekLow": 75,
+      "marketCap": 3300000000000
+    }
+  ],
+  "recommendations": [
+    {
+      "symbol": "NVDA",
+      "companyName": "NVIDIA Corporation",
+      "score": 79,
+      "thesis": "Momentum teknologi AI masih kuat dan skala bisnis mendukung narasi pertumbuhan, tetapi valuasi tetap wajib dipantau.",
+      "risks": [
+        "Valuasi bisa cepat mahal",
+        "Dependensi pada siklus capex AI",
+        "Volatilitas berita regulator dan ekspor"
+      ],
+      "reasonsToBuy": [
+        "Momentum harga relatif kuat",
+        "Eksposur besar ke tema AI",
+        "Likuiditas dan market cap sangat tinggi"
+      ],
+      "action": "BUY",
+      "price": 132.2,
+      "changePercent": 1.85
+    },
+    {
+      "symbol": "MSFT",
+      "companyName": "Microsoft Corporation",
+      "score": 74,
+      "thesis": "Bisnis cloud dan ekosistem software defensif membuat saham ini cocok untuk daftar beli bertahap.",
+      "risks": [
+        "Pertumbuhan bisa melambat",
+        "Persaingan cloud ketat",
+        "Valuasi premium"
+      ],
+      "reasonsToBuy": [
+        "Bisnis recurring revenue kuat",
+        "Eksposur AI enterprise",
+        "Neraca sangat solid"
+      ],
+      "action": "BUY",
+      "price": 428.45,
+      "changePercent": 0.73
+    },
+    {
+      "symbol": "AAPL",
+      "companyName": "Apple Inc.",
+      "score": 68,
+      "thesis": "Kualitas bisnis tetap bagus, tetapi entry ideal sebaiknya menunggu katalis atau valuasi yang lebih menarik.",
+      "risks": [
+        "Ketergantungan iPhone",
+        "Tekanan regulasi",
+        "Pertumbuhan hardware bisa moderat"
+      ],
+      "reasonsToBuy": [
+        "Brand kuat",
+        "Arus kas stabil",
+        "Buyback mendukung EPS"
+      ],
+      "action": "WATCH",
+      "price": 210.15,
+      "changePercent": 0.88
+    }
+  ],
+  "news": {
+    "AAPL": [
+      {
+        "title": "Apple expands AI features across devices",
+        "link": "https://news.google.com/rss/search?q=AAPL%20stock",
+        "source": "Google News",
+        "pubDate": "2026-04-18T00:00:00.000Z",
+        "contentSnippet": "Investors watch how AI features may support upgrade cycles."
+      }
+    ],
+    "MSFT": [
+      {
+        "title": "Microsoft cloud demand remains in focus",
+        "link": "https://news.google.com/rss/search?q=MSFT%20stock",
+        "source": "Google News",
+        "pubDate": "2026-04-18T00:00:00.000Z",
+        "contentSnippet": "Azure and AI monetization remain core drivers for analysts."
+      }
+    ],
+    "NVDA": [
+      {
+        "title": "NVIDIA supply and AI chip demand continue to drive sentiment",
+        "link": "https://news.google.com/rss/search?q=NVDA%20stock",
+        "source": "Google News",
+        "pubDate": "2026-04-18T00:00:00.000Z",
+        "contentSnippet": "Semiconductor demand remains central to the investment thesis."
+      }
+    ]
+  }
+}
